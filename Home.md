@@ -1,1 +1,1 @@
-Welcome to the HackED wiki!
+This repository was created for the January 2022 HackED Hackathon for team Bach to the Future. The team consists of Albert Li, Aron Gu, Bach Wongwandanee, Eric Cheng, Khush {please add}, Nikolai Albricht{please correct}.
